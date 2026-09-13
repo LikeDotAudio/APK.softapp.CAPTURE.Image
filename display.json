@@ -1,0 +1,13 @@
+{
+  "id": "SCANALIZER_Extractor_Image",
+  "name": "Image Extractor & Analyzer",
+  "icon": "\ud83d\udd0d",
+  "group": "Scanalyzer",
+  "subGroup": "1 \u00b7 Scan",
+  "stage": "10",
+  "kind": "extractor",
+  "class": "execution",
+  "description": "EXECUTION: DEVICE UNDER TEST \u2014 Scans, extracts, and classifies raster image features and acoustic graphics.",
+  "topic": "APK.audio/Gui/Display/SCANALIZER_Extractor_Image",
+  "autostart": false
+}
