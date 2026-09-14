@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Extractor & Acoustic Graphics Scanner</title>
+    <style>
+        :root {
+            --bg-color: #0e1217;
+            --panel-bg: #181e26;
+            --accent-color: #f4902c;
+            --text-color: #e6edf3;
+            --muted-text: #8b949e;
+            --border-color: #30363d;
+        }
+        body {
+            margin: 0;
+            padding: 24px;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 24px;
+        }
+        .header-icon {
+            font-size: 36px;
+            background: rgba(244, 144, 44, 0.15);
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid var(--accent-color);
+        }
+        .header-title {
+            margin: 0;
+            font-size: 24px;
+            color: #ffffff;
+        }
+        .header-subtitle {
+            margin: 4px 0 0 0;
+            color: var(--muted-text);
+            font-size: 14px;
+        }
+        .panel {
+            background-color: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        .dropzone {
+            border: 2px dashed var(--accent-color);
+            border-radius: 12px;
+            padding: 40px;
+            text-align: center;
+            background: rgba(244, 144, 44, 0.05);
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .dropzone:hover {
+            background: rgba(244, 144, 44, 0.1);
+        }
+        .btn {
+            background-color: var(--accent-color);
+            color: #ffffff;
+            border: none;
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-icon">🖼️</div>
+            <div>
+                <h1 class="header-title">Image Scanner & Feature Extractor</h1>
+                <p class="header-subtitle">Scans, extracts, and classifies raster image features and acoustic graphics</p>
+            </div>
+        </div>
+        <div class="panel">
+            <div class="dropzone" id="drop-area">
+                <div style="font-size: 48px; margin-bottom: 12px;">📷</div>
+                <div style="font-size: 16px; font-weight: 600;">Drag & drop image file or click to upload</div>
+                <div style="font-size: 13px; color: var(--muted-text); margin-top: 6px;">Supports PNG, JPEG, SVG, TIFF, and Waveform graphics</div>
+            </div>
+            <button class="btn" id="analyze-btn">Analyze Raster Features</button>
+        </div>
+    </div>
+</body>
+</html>
