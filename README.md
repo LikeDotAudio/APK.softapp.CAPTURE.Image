@@ -44,3 +44,7 @@ Four source files plus a static page. Each source file is a byte-identical copy 
 5. **Per-file failure is local.** A file whose dimensions or EXIF cannot be read is logged and the batch carries on (`imageExtractor.ts`).
 
 Against doctrine: when the classifier cannot get a canvas or decode the image it answers `REAL_PHOTOGRAPH` at confidence 0.5 (`imageClassifier.ts` `getDefaultClassification`), a substitute value where *Refusal over fabrication* asks for "unknown"; and `index.html` is a page with no behaviour.
+
+<!-- wiki:smoke -->
+**Smoke test** — ✅ PASS 2/2 since 2026-10-30 12:51 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
+<!-- /wiki:smoke -->
