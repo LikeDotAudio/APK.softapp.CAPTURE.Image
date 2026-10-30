@@ -32,7 +32,7 @@ Four source files plus a static page. Each source file is a byte-identical copy 
 ## 🚀 Usage & Integration
 * **Web Portal Entry**: none of its own (no `app` key in `display.json`); the analyzer is the image inspector inside Scanalyzer.Like.audio.
 * **Remote Repository**: https://github.com/LikeDotAudio/APK.softapp.CAPTURE.Image
-* **Also linked as**: `SCANALYZER.Like.audio/01_CAPTURES/CAPTURE.Image` (symlink). To change behaviour, edit the Scanalyzer copies.
+* **Also linked as**: `SCANALYZER.Like.audio/01_CAPTURES/CAPTURE.Image` (symlink). To change behaviour, edit the Scanalyzer copies, then run `python3 01_CAPTURES/sync_copies.py --write` there (the root `scanalyzer.yml` runs `--check`).
 
 ---
 

@@ -9,6 +9,6 @@ No build file here. The TypeScript originals build with Scanalyzer's `Web_Front`
 - **This folder** — copied with the Softapps tree into WEB.Frontend-Assets and Storage-Portal (`DATABASE.server.SQL`) images; `https://apk.audio/APK:Softapps/CAPTURE/CAPTURE.Image/index.html` serves the mock-up.
 
 ## Not automated
-Building the graphics suite; tests of the analyzer or classifier; keeping these copies identical to the originals.
+Building the graphics suite; tests of the analyzer or classifier (keeping the copies identical is `SCANALYZER.Like.audio/01_CAPTURES/sync_copies.py --check` (run by the root `scanalyzer.yml`) fails on any drift from the Scanalyzer originals; `--write` copies them over).
 
 Repository: `https://github.com/LikeDotAudio/APK.softapp.CAPTURE.Image`

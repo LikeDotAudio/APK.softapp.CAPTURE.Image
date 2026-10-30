@@ -14,4 +14,4 @@ The four source files are byte-identical copies of Scanalyzer files (`graphics_s
 ## Where it falls short
 - `index.html` is a mock-up with no script; `display.json` has no `app` (Soft Apps Law 1) and its topic carries nothing.
 - A measured classification's confidence is clamped to 0.65–0.99 — a score, not a calibrated probability.
-- Nothing keeps the copies identical to the originals.
+- (Kept) `SCANALYZER.Like.audio/01_CAPTURES/sync_copies.py --check` (run by the root `scanalyzer.yml`) fails on any drift from the Scanalyzer originals; `--write` copies them over.
