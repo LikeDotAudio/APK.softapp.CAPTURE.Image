@@ -13,6 +13,7 @@ There is nothing to build or run here. The functions this repository used to cop
 ## Files
 | File | What it is |
 |---|---|
+| `index.html` | Thin launcher: a `target="_top"` link to `/#/scanalyzer`, system colours only. Kept because OS tiles open this path. |
 | `display.json` | Launcher pointer (Scanalyzer `1 · Scan`, stage 10): `"route": "#/scanalyzer"`, so the Launch Pad opens the OS Scanalyzer window (`OS/Window Manager/launch-app`) instead of this folder. No `topic`, `entry` or `app` — nothing here publishes or serves a page. |
 | `README.md` | The pointer. |
 

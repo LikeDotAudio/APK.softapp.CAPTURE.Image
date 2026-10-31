@@ -17,8 +17,8 @@ None of its own any more. This is a pointer repo: since 2026-10-30 the extractor
 |---|---|---|
 | Coupling & Cohesion | 2 | No code. The reverse symlink from Scanalyzer is the one file-level tie left (Scanalyzer's; handoff filed). |
 | Boundary Integrity | 3 | Nothing to adapt |
-| Duplication Control | 3 | One home now; the orphan mock-up with its own palette is gone |
-| Testing & Contracts | 3 | No dead topic; smoke no longer reports a do-nothing page as deployed |
+| Duplication Control | 3 | One home now; the mock-up with its own palette is replaced by a colour-free thin launcher |
+| Testing & Contracts | 3 | No dead topic; the page smoke serves is now an honest launcher |
 | Change management | 3 | Retirement documented with an end state (launcher alias) |
 Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absent / violated.
 
@@ -26,3 +26,4 @@ Score key: 3 meets the standard · 2 minor gaps · 1 significant gaps · 0 absen
 1. **Good: the copy-is-a-fork problem is fixed.** [README.md](../../README.md) maps every removed file to its single home in Scanalyzer, with how it is built and tested there. There is no sync script left to drift.
 2. **The smoke check is minimal.** [SMOKE](../%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md) has only a "pushed" check. That is enough for a pointer.
 3. **Inbound symlink — waiting on SCANALYZER.Like.audio (handoff filed).** `SCANALYZER.Like.audio/01_CAPTURES/CAPTURE.Image` still links this folder in. This repo's side is done (README/ARCHITECTURE name it as Scanalyzer's to drop, the end state is recorded); the link itself is Scanalyzer's change.
+4. **Thin launcher kept for OS tiles — waiting on the root/OS owner (handoff filed).** `index.html` remains only because `OS/Launch Pad/app-database/build-app-database.js` (`ImageScanner`), `OS/system/project-apps.json` and the CenterLauncher open it; once they use `#/scanalyzer` it can go (SDK/contracts PR-02).

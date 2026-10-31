@@ -19,6 +19,7 @@ Until 2026-10-30 this repository held byte-identical copies of Scanalyzer source
 ### What is still here
 | File | What it is |
 |---|---|
+| `index.html` | A thin launcher: one link, `target="_top"`, to the OS Scanalyzer window (`/#/scanalyzer`); no script, no palette of its own (system colours). It stays because OS tiles open this path (Launch Pad `app-database/build-app-database.js` id `ImageScanner`, the generated `OS/system/project-apps.json`); repointing them is handed off. |
 | `display.json` | Launcher pointer (Scanalyzer `1 · Scan`, stage 10): `"route": "#/scanalyzer"`, so the Launch Pad opens the OS Scanalyzer window (`OS/Window Manager/launch-app`) instead of this folder. No `topic`, `entry` or `app` — nothing here publishes or serves a page. |
 
 Nothing here publishes on the bus; the dead `topic` this manifest used to declare was dropped (2026-10-30 audit).
@@ -33,5 +34,5 @@ This repo stays as a **launcher alias**: one `display.json` with a `route` into 
 The wiki — principles, architecture, delivery — starts at [Documentation/README.md](Documentation/README.md).
 
 <!-- wiki:smoke -->
-**Smoke test** — ✅ PASS 1/1 since 2026-10-30 12:51 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
+**Smoke test** — ✅ PASS 2/2 since 2026-10-30 12:51 EDT — [results](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/SMOKE.md)
 <!-- /wiki:smoke -->

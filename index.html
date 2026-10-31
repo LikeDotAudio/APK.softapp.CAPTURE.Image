@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Extractor (opens Scanalyzer)</title>
+<!-- A THIN LAUNCHER, not an app (2026-10-30 audit). The image analyser lives in
+     SCANALYZER.Like.audio; this page exists only because OS tiles still open
+     APK:Softapps/CAPTURE/CAPTURE.Image/index.html (Launch Pad app-database
+     'ImageScanner', handoff filed to repoint it). No palette of its own: system
+     colours under color-scheme, so it follows the theme without a hex. -->
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 24px; font-family: system-ui, sans-serif; background: Canvas; color: CanvasText; }
+  a { color: LinkText; }
+</style>
+</head>
+<body>
+<h1>Image Extractor &amp; Analyzer</h1>
+<p>This lives in the Scanalyzer now: its file inspector runs the image analyser, classifier and metadata extractor.</p>
+<p><a id="open" href="/#/scanalyzer" target="_top">Open Scanalyzer</a></p>
+</body>
+</html>
