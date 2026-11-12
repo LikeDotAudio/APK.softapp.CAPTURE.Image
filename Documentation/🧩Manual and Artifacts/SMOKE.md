@@ -4,7 +4,7 @@ Is `CAPTURE.Image` deployed? Written by `.apk.scripts/smoke.py` from the module'
 
 ← [Wiki home](../README.md)
 
-**✅ PASS** — 1/1 checks, since 2026-10-30 12:51 EDT
+**✅ PASS** — 1/1 checks, since 2026-11-12 00:15 EST
 
 | Check | Target | Result | Detail |
 |---|---|---|---|
@@ -12,4 +12,4 @@ Is `CAPTURE.Image` deployed? Written by `.apk.scripts/smoke.py` from the module'
 
 Re-run: `python3 .apk.scripts/smoke.py PODS/POD.THIN/Softapps/CAPTURE/CAPTURE.Image`
 
-<!-- smoke:sig 68184fdc38e0 since 2026-10-30 12:51 EDT -->
+<!-- smoke:sig 667e6179621b since 2026-11-12 00:15 EST -->
